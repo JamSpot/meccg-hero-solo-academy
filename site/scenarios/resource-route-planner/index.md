@@ -68,6 +68,12 @@ The Academy's worked route is Moria → Goblin-gate → Blue Mountain Dwarf-hold
 
 For the alternative **Iron Hill Dwarves** faction objective, use the [Iron Hill Dwarf-hold Expedition]({{ '/routes/iron-hill-expedition/' | relative_url }}). It compares the direct Starter Movement from Lórien with a staged non-Haven route and explains the faction influence check.
 
+## 3B. Optional later equipment objective — Sarn Goriwing
+
+Sarn Goriwing is a later Major Item destination, not an opening detour. It allows minor/major Items, so both Durin's Axe and Hauberk of Bright Mail are legal there. The printed Starter Movement path from Lórien avoids Seized by Terror; a legal Region Movement route through Southern Mirkwood includes a Dark-domain and makes Seized by Terror legal. Both routes use the same 2/2 site draw and six-card solo Hazard draw.
+
+The [Sarn Goriwing route comparison]({{ '/routes/sarn-goriwing/' | relative_url }}) explains the route and Item trade-off. Use the [Sarn Goriwing Route & Hazard Lab]({{ '/scenarios/sarn-goriwing-route-lab/' | relative_url }}) to practise the six-card Hazard hand before adding this objective to a campaign.
+
 ## 4. Practice tasks
 
 1. Mark each of these as **main play deck** or **sideboard**: Iron Hill Dwarves; Blue Mountain Dwarves; Book of Mazarbûl; Gollum.

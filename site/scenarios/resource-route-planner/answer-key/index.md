@@ -49,6 +49,16 @@ Do not put Dead Marshes in the Hero Location deck. The current official rules re
 
 The Wind Throne is a Ruins & Lairs in Grey Mountain Narrows and permits Information plus minor/major Items. It is therefore a legal alternative destination for the Major Items Durin's Axe and Hauberk of Bright Mail. It does not permit Greater Items, so Wormsbane remains a Caves of Ûlund or The Lonely Mountain objective. The old Dead Marshes suggestion for Wormsbane is invalid for both alignment and item-category reasons.
 
+## 9. Sarn Goriwing as a later equipment objective
+
+Sarn Goriwing is the correct later destination for testing Durin's Axe and Hauberk of Bright Mail. Its Hero site card permits minor and major Items. The site is a Shadow-hold in the Wilderness region Heart of Mirkwood, with a 2/2 draw and an Orc automatic attack of three strikes at 5.
+
+From Lórien, Starter Movement uses the printed Wilderness → Border-land → Wilderness → Wilderness path and does not permit Seized by Terror. A legal Region Movement route through Wold & Foothills → Anduin Vales → Southern Mirkwood → Heart of Mirkwood includes a Dark-domain, so Seized by Terror becomes legal. Both routes still produce a six-card solo Hazard draw and a five-card Hazard Limit.
+
+Durin's Axe is the larger Dwarf reward (+4 prowess, 4 MP, 3 corruption points). Hauberk of Bright Mail is the defensive choice (+2 body to a Warrior, 2 MP, 1 corruption point). The starting Dwarves are Warriors, so all are legal bearers. The correct choice depends on the company's corruption and survival needs, not MP value alone.
+
+The complete route and River/Seized by Terror interaction are in the [Sarn Goriwing route guide]({{ '/routes/sarn-goriwing/' | relative_url }}) and [practice lab]({{ '/scenarios/sarn-goriwing-route-lab/' | relative_url }}).
+
 ## Next steps
 
 - [Book of Mazarbûl — Second Expedition workbook]({{ '/scenarios/book-journey/' | relative_url }})

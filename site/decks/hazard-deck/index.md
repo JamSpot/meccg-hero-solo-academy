@@ -454,3 +454,16 @@ The counts are copies in the fixed 16-creature package, not probabilities and no
 This route also confirms two non-creature limits in the current package: Seized by Terror has no Shadow-land or Dark-domain to key to, and Watcher in the Water has neither its Coastal Sea requirement nor its explicit Moria permission. Despair of the Heart remains conditional on an eligible target; Full of Froth and Rage and Wake of War need their required creature attack.
 
 **Deck decision:** do not alter the 30-card Hazard baseline for this route. It still offers a meaningful set of legal creatures on the direct return, but the four-card draw limits how many can be presented in one phase. Record the route in the first three games before considering any card-count change. See the [route explanation]({{ '/routes/blue-mountain-rivendell/' | relative_url }}) and [practice lab]({{ '/scenarios/blue-mountain-return-lab/' | relative_url }}).
+
+
+## New route audit — Sarn Goriwing from Lórien
+
+Sarn Goriwing is a useful test of the difference between a **Shadow-hold site** and a **Shadow-land region**. Its Hero site card is a Shadow-hold in the Wilderness region Heart of Mirkwood. The printed Starter Movement path from Lórien is Wilderness → Border-land → Wilderness → Wilderness, so Seized by Terror is not legal. A legal Region Movement path through Southern Mirkwood includes a Dark-domain, making both Seized by Terror copies legal.
+
+The route comparison does not change the draw: Sarn Goriwing is 2/2, so the solo Hazard draw is six and the five-Dwarf Hazard Limit remains five. The current deck has 10/16 creature copies legal on either path. The Region Movement path adds two potentially live Seized by Terror copies, raising the route's potentially live card-text count from 20/30 to 22/30.
+
+The route also makes the River/Seized combination strategically important because Óin is the starting company's only Ranger. If Seized by Terror successfully splits Óin, River cannot be canceled and the company loses its Site Phase. The route is a strong reason to keep the 30-card Hazard list unchanged until the baseline games are complete: it gives us a clear, controlled route-specific test rather than a theoretical reason to swap cards.
+
+Arouse Minions is a possible later experiment at Sarn Goriwing because the site is a Shadow-hold; it would raise the Orc automatic attack from three strikes at 5 to three strikes at 8. It is not in the fixed deck. Arouse Denizens is not legal at this site because Sarn Goriwing is not a Ruins & Lairs.
+
+Work through the [Sarn Goriwing Route & Hazard Lab]({{ '/scenarios/sarn-goriwing-route-lab/' | relative_url }}) and its [model answer]({{ '/scenarios/sarn-goriwing-route-lab/answer-key/' | relative_url }}) before considering a future Hazard variant.

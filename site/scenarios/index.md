@@ -83,3 +83,6 @@ Use the new [Seized by Terror — Aftermath & Regrouping Lab]({{ '/scenarios/sei
 
 
 Complete the new [Blue Mountain Return & Haven Choice Lab]({{ '/scenarios/blue-mountain-return-lab/' | relative_url }}) and its [model answer]({{ '/scenarios/blue-mountain-return-lab/answer-key/' | relative_url }}) after storing Book of Mazarbûl. It compares a direct Númeriador → Arthedain → Rhudaur Region Movement to Rivendell with the two-leg Starter Movement via Grey Havens, including the correct Haven draw numbers and route-specific creature keys.
+
+
+Complete the new [Sarn Goriwing Route & Hazard Lab]({{ '/scenarios/sarn-goriwing-route-lab/' | relative_url }}) and its [model answer]({{ '/scenarios/sarn-goriwing-route-lab/answer-key/' | relative_url }}) to compare Starter Movement with a four-region Region Movement route through Southern Mirkwood. It distinguishes the Shadow-hold site type from a Dark-domain region, tests the fixed six-card Hazard hand, and resolves the Seized by Terror / River threat against the company's only Ranger. The [route guide]({{ '/routes/sarn-goriwing/' | relative_url }}) also connects the optional journey to Durin's Axe and Hauberk of Bright Mail.

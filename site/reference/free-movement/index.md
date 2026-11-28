@@ -528,3 +528,19 @@ The direct route exposes Cave Worm through Númeriador and Giant Spiders through
 **Teaching point:** a nearest-Haven relationship governs Starter Movement, not Region Movement. You can choose a different Haven by a legal Region Movement route. For the complete card-by-card comparison, see [Blue Mountain Dwarf-hold → Rivendell]({{ '/routes/blue-mountain-rivendell/' | relative_url }}) and the [Return & Haven Choice Lab]({{ '/scenarios/blue-mountain-return-lab/' | relative_url }}).
 
 The draw numbers are based on the site of origin whenever the company moves to a Haven. The four- and six-card solo draws are separate Movement/Hazard Phases; do not combine their Hazard Limits.
+
+
+## 9F. Same destination, different Hazard menu — Lórien to Sarn Goriwing
+
+Sarn Goriwing is a particularly clear comparison because both Starter Movement and Region Movement are legal from Lórien, but they do not expose the same region types.
+
+- **Starter Movement:** use the printed Wilderness → Border-land → Wilderness → Wilderness path. It contains no Shadow-land or Dark-domain.
+- **Region Movement:** Wold & Foothills → Anduin Vales → Southern Mirkwood → Heart of Mirkwood. This is four adjacent regions and includes the Dark-domain of Southern Mirkwood.
+
+The destination is a **Shadow-hold** in a **Wilderness** region. That site type does not make Seized by Terror legal. The card requires a moving character to pass through a Shadow-land or Dark-domain region. Therefore Seized by Terror is illegal on the Starter path and legal on the Region Movement path.
+
+The normal Hazard draw is 2 on both routes, so the solo Hazard draw is six on both routes. The five-Dwarf Hazard Limit is also five on both routes. The Region Movement path is not more dangerous because it draws more cards; it is more dangerous because it makes two additional Seized by Terror copies legal.
+
+The site is a useful destination for Durin's Axe or Hauberk of Bright Mail. It has an Orc automatic attack of three strikes at 5 if entered, separate from the Hazard Limit. Óin is the starting company's only Ranger, so a successful Seized by Terror against him can make River impossible to cancel and deny the Site Phase.
+
+For the full card-by-card audit, see [Lórien → Sarn Goriwing]({{ '/routes/sarn-goriwing/' | relative_url }}) and complete the [Sarn Goriwing Route & Hazard Lab]({{ '/scenarios/sarn-goriwing-route-lab/' | relative_url }}) with its [model answer]({{ '/scenarios/sarn-goriwing-route-lab/answer-key/' | relative_url }}).

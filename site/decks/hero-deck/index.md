@@ -660,3 +660,13 @@ The fixed 36-card Hero list does not need a new Resource merely to return from B
 Keep Great-road in the locked baseline for testing, but do not treat it as the Blue Mountain return solution: Great-road requires the company to start at a Haven, and Blue Mountain Dwarf-hold is a Free-hold. It remains an optional Haven-based sortie card. Do not remove or add copies until the first three baseline games provide evidence.
 
 Use the [Blue Mountain → Rivendell route example]({{ '/routes/blue-mountain-rivendell/' | relative_url }}) to plan the return and the [Return & Haven Choice Lab]({{ '/scenarios/blue-mountain-return-lab/' | relative_url }}) to test its implications.
+
+
+## Later equipment objective — Sarn Goriwing
+
+The fixed 30-Resource list already has two Major Items that can be played at **Sarn Goriwing**: Durin's Axe and Hauberk of Bright Mail. The Hero site is a Shadow-hold in Heart of Mirkwood and permits minor/major Items. The five starting Dwarves are Warriors, so either Item has a legal bearer if the company reaches the site and can complete its Site Phase.
+
+- **Durin's Axe:** when borne by a Dwarf, +4 prowess, 4 MP and 3 corruption points.
+- **Hauberk of Bright Mail:** a Warrior gets +2 body, 2 MP and 1 corruption point.
+
+This is a later optional expedition, not a replacement for the Book mission. The route comparison matters because the printed Lórien Starter path avoids Seized by Terror, while a legal four-region route through Southern Mirkwood exposes the company to it. Use the [Sarn Goriwing route comparison]({{ '/routes/sarn-goriwing/' | relative_url }}) before deciding whether the item reward justifies the trip. Keep the Resource list unchanged through the first three baseline games.
