@@ -30,7 +30,7 @@ Keep the last two labels separate. Sarn Goriwing is a **Shadow-hold site** in a 
 
 ### Option A — Starter Movement
 
-Lórien lists Sarn Goriwing as a site whose nearest Haven is Lórien. Starter Movement is therefore available. Use the printed site path:
+Sarn Goriwing lists Lórien as its nearest Haven, so Starter Movement is available. Use the printed site path:
 
 **Wilderness → Border-land → Wilderness → Wilderness**
 
@@ -101,7 +101,7 @@ That is a real route cost. It is not reflected in the site's draw number.
 
 The six-card solo draw is not a six-card Hazard Limit. The five-Dwarf company may face up to five Hazard plays. The Orc automatic attack is a separate Site Phase attack; it is not a Hazard card and does not use a Hazard slot.
 
-The five starting Dwarves are all Warriors and each has +1 prowess against Orcs. That helps with the site's attack, but it does not protect them from the Spider, Animal, corruption or River effects in the Hazard phase.
+The five starting Dwarves are all Warriors. All five have an Orc bonus: Thorin II has +3 prowess against Orcs; Dori, Kíli, Glóin and Óin each have +1. That helps with the site's attack, but it does not protect them from the Spider, Animal, corruption or River effects in the Hazard phase.
 
 ## Why the Region route creates a River-denial threat
 
