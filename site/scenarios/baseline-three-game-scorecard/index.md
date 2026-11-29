@@ -58,13 +58,13 @@ Moria's Hero site card is **3/2**: three normal Hazard cards for the opposing pl
 |---|---|---:|
 | Normal Hazard draw | Moria's darker number | 3 |
 | Solo Hazard draw | 2 + (2 × 3) | **8** |
-| Hero draw | Moria's lighter number; starting Dwarves qualify | Up to **2** |
+| Hero draw | Moria's lighter number; company contains a character of mind 3 or greater | **At least 1, up to 2** |
 | Base Hazard Limit | Five-character company | **5** |
 | Site automatic attack if entered | Orcs | **4 strikes at 7 prowess** |
 
 Keep the three numbers separate:
 
-- The Hero player draws up to two cards from the **36-card Hero play deck**.
+- The Hero player must draw at least one and may draw up to two cards from the **36-card Hero play deck** because the starting company contains characters with mind 3 or greater.
 - The solo Hazard side draws **eight cards from the separate Hazard deck**.
 - The company can normally face no more than **five Hazard plays that count against its Hazard Limit**.
 
