@@ -26,6 +26,8 @@ Arda card pools, Arda rules and Arda-specific solitaire variants are maintained 
 
 ## Latest research modules
 
+- [Controlled First Three Games — Baseline Scorecard](https://jamspot.github.io/meccg-hero-solo-academy/scenarios/baseline-three-game-scorecard/) — a repeatable five-Dwarf Rivendell → Moria test that separates three comparable baseline runs from route and recovery drills.
+
 - [Physical Card Acquisition Checklist](https://jamspot.github.io/meccg-hero-solo-academy/decks/acquisition-checklist/) — all 88 cards in the first-play setup, grouped by expansion, with the corrected Hero-only Location deck and physical assembly steps.
 
 - [Hazard Deck Balance Lab](https://jamspot.github.io/meccg-hero-solo-academy/scenarios/hazard-deck-balance-lab/) and [model answer](https://jamspot.github.io/meccg-hero-solo-academy/scenarios/hazard-deck-balance-lab/answer-key/) — route-specific draw probabilities, baseline audit and a controlled two-card Hazard experiment.
