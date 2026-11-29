@@ -97,7 +97,9 @@ Record whether the Book was:
 
 If it is not in hand, make the Site Phase decision honestly. You may decline to enter Moria and avoid its automatic attack, but you cannot play the Book there that turn. Do not pretend the Book was available just to complete the exercise.
 
-If it is in hand and the company enters Moria, attempt it only if the site, character and card conditions are satisfied. The first three-game test ends after this Moria Site Phase decision; storing the Book at Blue Mountain is a later campaign objective.
+If it is in hand and the company enters Moria, resolve the Site Phase in the correct order: eligible on-guard attacks affecting the automatic attack may be revealed, then face Moria's Orc automatic attack; resolve any other eligible on-guard or agent attacks, and only after successful entry attempt the Book. An ordinary Site Phase resource cannot be played before the company has successfully entered. The first three-game test ends after this Moria Site Phase decision; storing the Book at Blue Mountain is a later campaign objective.
+
+**Starting-company combat note:** all five Dwarves are Warriors and have an Orc bonus. Thorin II has +3 prowess against Orcs; Dori, Kíli, Glóin and Óin each have +1. Apply those printed bonuses to Moria's Orc automatic attack, but do not assume that the attack is harmless: assign strikes and resolve combat normally. These bonuses do not apply to non-Orc Hazard attacks.
 
 ## 5. Record each run
 
