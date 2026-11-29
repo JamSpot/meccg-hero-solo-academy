@@ -17,6 +17,8 @@ After three short sessions, aim to answer:
 5. When is recovery better than forcing an objective with a weakened company?
 6. Which decision caused a problem, rather than which card happened to be present?
 
+For a controlled deck comparison, complete the [Controlled First Three Games — Baseline Scorecard]({{ '/scenarios/baseline-three-game-scorecard/' | relative_url }}). **Repeat the same five-Dwarf Rivendell → Moria test three times.** The route-comparison and recovery exercises below are useful practice drills, but they are not separate baseline games.
+
 ## Before you start
 
 Use a **five-card hand** for this solo teaching setup. Keep separate: the 36-card Hero play deck, the 30-card Hazard deck, Location deck, character pool, Hero and Hazard discard piles, and any sideboard. Keep the sideboard out of the beginner test unless the selected rules explicitly call for it.
@@ -24,7 +26,7 @@ Use a **five-card hand** for this solo teaching setup. Keep separate: the 36-car
 Read [Which Solo Rules Are We Using?]({{ '/reference/solo-ruleset/' | relative_url }}) first. The Academy combines normal MECCG rules for movement, site paths, card legality and Hazard Limits with a separately identified solitaire draw procedure. Do not silently import individual rules from another solo system.
 Track the two Hero-hand reset points: after each company's Movement/Hazard Phase and again at End of Turn. For Hazard cards, record ordinary unplayed draws separately from any card saved because it requires Doors of Night. The active baseline has no Doors of Night, so this saved area should normally remain empty. Complete the [Solo Deck Cycle Lab]({{ '/scenarios/solo-deck-cycle-lab/' | relative_url }}) before evaluating a later Hazard variant.
 
-## Test A — Baseline expedition
+## Test A — Baseline expedition (repeat this same test three times)
 
 **Mission:** start at Rivendell and travel to Moria to attempt to acquire Book of Mazarbul. Use the Hero and Hazard lists unchanged.
 
@@ -74,7 +76,7 @@ After the Movement/Hazard Phase, record the company's actual condition before de
 
 Do not mark a route as good merely because the company survived. Ask whether it arrived able to accomplish the objective and whether the risk was worth the expected reward.
 
-## Test B — Compare two legal routes
+## Test B — Route-comparison drill (not a baseline run)
 
 On a fresh setup, compare two movement options that your physical region cards and site cards actually permit. Do not invent an adjacency to make the exercise work.
 
@@ -87,7 +89,7 @@ Score each option from 0 to 2: legality confidence, Hazard exposure, objective v
 
 This score is a thinking aid, not a game rule. An illegal route is never rescued by a good score. Write down which fact would make you change your choice.
 
-## Test C — The recovery decision
+## Test C — Recovery decision drill (not a baseline run)
 
 Practise a turn in which the company reaches a destination with its best fighter tapped or wounded and an important avoidance resource already spent. This is a decision drill; you do not need to pretend that a particular random draw occurred.
 
@@ -155,13 +157,17 @@ Keep the 30-card baseline unchanged for the first three games. Only if the recor
 **5 — Same resource repeatedly unused.** A card remains in hand through several games.  
 **Model approach:** record whether a legal opportunity arose, whether the card was needed for a future plan, and whether another card repeatedly displaced it. Consider changing it only after repeated evidence.
 
-## Three-game log
+## Three-game baseline log
 
-| Session | Main objective | Route legal? | Main Hazard lesson | Hero resource that mattered | Arrival / recovery decision | One change to test next time |
-|---|---|---|---|---|---|---|
-| 1 — Baseline | | | | | | |
-| 2 — Route comparison | | | | | | |
-| 3 — Recovery pressure | | | | | | |
+Use the dedicated [Controlled First Three Games scorecard]({{ '/scenarios/baseline-three-game-scorecard/' | relative_url }}) for the full card-by-card record. All three runs use the same starting company, 36-card Hero deck, 30-card Hazard deck, Rivendell → Moria route and five-card Hazard Limit; only the shuffle and your decisions vary.
+
+| Run | Same Moria mission completed? | Book seen by Moria? | Legal Hazard plays available | Entered Moria? | Book played? | Key lesson |
+|---|---|---|---:|---|---|---|
+| 1 | | | | | | |
+| 2 | | | | | | |
+| 3 | | | | | | |
+
+Do not label a route-comparison drill or recovery drill as one of these three baseline runs.
 
 ## Ready-to-review checklist
 
