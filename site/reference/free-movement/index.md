@@ -130,6 +130,8 @@ When comparing two legal routes, ask:
 
 The shortest route is not always best. A longer legal route might improve future position; a safer route might preserve the company for a more valuable expedition. Compare the whole expedition, not one movement in isolation.
 
+In a full scoring game, also consider the **current composition of the Hazard deck**. Creatures defeated for kill MPs are removed from future Hazard cycles, so the same route can face a different mix later in the campaign. The [Hazard Deck Attrition Lab]({{ '/scenarios/hazard-deck-attrition-lab/' | relative_url }}) shows how the Moria draw changes as creatures leave the deck; the [Route Exposure Matrix]({{ '/scenarios/route-exposure-matrix/' | relative_url }}) shows which of the remaining cards are legal on each route.
+
 ### Why Region Movement removes the forced Haven detour
 
 The original *The Wizards* rules explicitly explain that Region Movement gives companies more options: **a company need not move to a Haven every other turn**. That is the practical meaning behind the phrase “free movement” in this Academy. You can travel directly between non-Haven sites when the route is legal; a Haven is a recovery and planning choice, not a compulsory waypoint.
