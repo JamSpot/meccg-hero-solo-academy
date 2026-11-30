@@ -109,6 +109,12 @@ The Hazard deck is separate. Under the Academy's explicitly labelled supplement 
 
 In scoring mode, defeated Hazard creatures are in the Hero MP pile, not the Hazard discard. They do not return when the Hazard deck is recycled. The Hazard deck can therefore become more event-heavy as the game progresses. That is an intended consequence of earning kill MPs, not a reason to put defeated creatures back.
 
+### How the mix changes — a worked Moria example
+
+The opening Hazard deck has 16 creatures and 14 non-creature Hazards. At a fresh shuffle, after eight creature cards have been defeated and removed, the deck has 22 cards: eight creatures and fourteen non-creatures. The expected number of creatures in the next eight-card Moria draw falls from 4.27 to 2.91; the chance of seeing five or more creatures falls from 42.6% to 7.2%. The chance of seeing at least one of the three Despair of the Heart copies rises from 62.1% to 76.4%, assuming all three remain. These are exact hypergeometric probabilities for a fresh shuffle, not predictions of any particular draw.
+
+Work through the [Hazard Deck Attrition Lab]({{ '/scenarios/hazard-deck-attrition-lab/' | relative_url }}) and its [model answer]({{ '/scenarios/hazard-deck-attrition-lab/answer-key/' | relative_url }}) for the full 0 / 4 / 8 / 12 creature comparison and the distinction between the Book mission and scoring mode.
+
 ## 6. Understand the Hazard deck's starting balance
 
 The 30-card Challenge Deck C Hazard list contains:
