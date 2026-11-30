@@ -158,6 +158,8 @@ The five-card opening hand contains at least one of the three Sage-capable cards
 
 **Deck status: working baseline for the first three recorded tests.** Use exactly these 36 cards: the 30 Resources above, the five non-Wizard characters retained from Challenge Deck C, and one Gandalf. No additional character slots are required for this 36-card test build. Do not add two extra Wizard cards simply to reproduce the historical 38-card Pallando package; that would change the comparison. The original three-Pallando list is legal, but it is not the active Gandalf baseline. This is an Academy adaptation, not the original Challenge Deck C list. Keep this list unchanged through the first three recorded games, then tune only in response to a specific playtest finding.
 
+The later scoring-game attrition effect belongs to the separate Hazard deck; it does not by itself justify changing the 36-card Hero list. Keep the Hero cards fixed while recording the baseline and use the [Hazard Deck Attrition Lab]({{ '/scenarios/hazard-deck-attrition-lab/' | relative_url }}) when you move from the Book mission into the full scoring trial.
+
 See [Gandalf and the Support Company]({{ '/decks/gandalf-support-company/' | relative_url }}) for his actual role, route options, separate-company Hazard calculations and sideboard plan. The [historical Pallando reference]({{ '/decks/pallando-support-company/' | relative_url }}) is not part of the active course.
 
 ## 15 Hero site cards — corrected Location deck
