@@ -529,7 +529,7 @@ The direct route exposes Cave Worm through Númeriador and Giant Spiders through
 
 **Teaching point:** a nearest-Haven relationship governs Starter Movement, not Region Movement. You can choose a different Haven by a legal Region Movement route. For the complete card-by-card comparison, see [Blue Mountain Dwarf-hold → Rivendell]({{ '/routes/blue-mountain-rivendell/' | relative_url }}) and the [Return & Haven Choice Lab]({{ '/scenarios/blue-mountain-return-lab/' | relative_url }}).
 
-The draw numbers are based on the site of origin whenever the company moves to a Haven. The four- and six-card solo draws are separate Movement/Hazard Phases; do not combine their Hazard Limits.
+The draw numbers are based on the site of origin whenever the company moves to a Haven. The four- and six-card solo draws are separate Movement/Hazard Phases; do not combine their Hazard Limits. For a route that continues from Moria to Blue Mountain, compare the [Route Draw & Hazard Attrition Lab]({{ '/scenarios/route-draw-attrition-lab/' | relative_url }}) before deciding whether the two-card saving on the Goblin-gate route is worth giving up Haven recovery.
 
 
 ## 9F. Same destination, different Hazard menu — Lórien to Sarn Goriwing
