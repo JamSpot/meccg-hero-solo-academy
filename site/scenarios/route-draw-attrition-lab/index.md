@@ -33,7 +33,7 @@ The five-Dwarf base Hazard Limit remains **5** in every row. It does not become 
 
 The Hero player makes a separate draw from the 36-card Hero play deck using the lighter site-card number. Those Hero cards do not come from the Hazard deck.
 
-Sources: [The Wizards — Solitaire Rules] (https://meccg.com/rules/by-expansion/the-wizards/) and [Council of Elrond Official Rules] (https://councilofelrond.org/rules/).
+Sources: [The Wizards — Solitaire Rules](https://meccg.com/rules/by-expansion/the-wizards/) and [Council of Elrond Official Rules] (https://councilofelrond.org/rules/).
 
 ## 2. The fixed Hazard deck
 
