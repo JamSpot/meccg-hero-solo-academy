@@ -298,6 +298,8 @@ The best item is not always the one with the highest MP value. Decide who will c
 | **Optional side objective** | Collect another item or ally. | Compare its site, route exposure, reward, and next position with the main mission. | A card in hand is not a command to travel to its site immediately. |
 
 This keeps the Hero deck practical: first learn one complete expedition, then use the historical resource map to choose the next objective deliberately. The no-Haven route is an advanced follow-up, not a shortcut around Hazard exposure: the solo draw is six cards on the Goblin-gate leg and four on the Blue Mountain leg. Blue Mountain Dwarf-hold has no automatic attack and a normal Hazard draw of one. Its site-type symbol is Free-hold [{F}], but it is still the named Dwarf-hold required by the Book's storage text. Store the Book at the **next turn's Organization Phase** while the company is at the site, after the bearer's corruption check; it cannot be stored in the arrival-turn Site Phase. You may then declare the next movement that same Organization Phase.
+ 
+For the final route choice, do not compare only the number of Hazard cards drawn. The [Route Draw & Hazard Attrition Lab]({{ '/scenarios/route-draw-attrition-lab/' | relative_url }}) combines the Book-storage objective, Gollum as an optional Goblin-gate target, the site's automatic attack, the separate five-card Hazard Limit and the value of recovering at Rivendell. It also shows how the Hazard deck's creature/event balance changes in a full scoring game.
 
 ## Sideboard
 
