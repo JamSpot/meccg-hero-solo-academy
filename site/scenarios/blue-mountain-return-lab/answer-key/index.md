@@ -69,7 +69,7 @@ The second Starter path has two Wilderness regions, so Giant Spiders is legal. C
 | Lesser Spiders ×3 | Yes — Wilderness | Yes — Wilderness | Yes — Wilderness |
 | Neeker-breekers ×2 | Yes — Wilderness | Yes — Wilderness | Yes — Wilderness |
 | Wargs ×2 | Yes — Wilderness | Yes — Wilderness | Yes — Wilderness |
-| Watcher in the Water ×3 | No — no Coastal Sea or Moria | No | No |
+| Watcher in the Water ×3 | Yes — double Wilderness | No — one Wilderness only | Yes — double Wilderness |
 
 ### Fixed four-card Hazard hand
 
@@ -77,16 +77,16 @@ The second Starter path has two Wilderness regions, so Giant Spiders is legal. C
 |---|---|---|---|
 | Cave Worm | Playable — Númeriador | Playable — Númeriador | Not playable — no named-region key |
 | Giant Spiders | Playable — three Wilderness | Not playable — only one Wilderness | Playable — two Wilderness |
-| Watcher in the Water | Not playable — no Coastal Sea or Moria | Not playable | Not playable |
+| Watcher in the Water | Playable — double Wilderness | Not playable — only one Wilderness | Playable — double Wilderness |
 | Seized by Terror | Not playable — no Shadow-land or Dark-domain | Not playable | Not playable |
 
 With this fixed four-card hand, the Hazard player can play two cards on the direct route (Cave Worm and Giant Spiders), one on the first Starter leg (Cave Worm), and one on the second Starter leg (Giant Spiders). All other cards in the sample hand fail their active conditions. Each playable creature still counts against that phase's Hazard Limit.
 
 That produces these route-legal creature-copy counts:
 
-- Direct Region Movement: **13 of 16**.
+- Direct Region Movement: **16 of 16**.
 - Blue Mountain → Grey Havens: **10 of 16**.
-- Grey Havens → Rivendell: **10 of 16**.
+- Grey Havens → Rivendell: **13 of 16**.
 
 These counts measure key legality, not the number of creatures actually drawn. The Hazard player must still draw the card and obey its other conditions.
 
