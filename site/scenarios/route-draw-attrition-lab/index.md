@@ -9,7 +9,7 @@ permalink: /scenarios/route-draw-attrition-lab/
 **This lab connects the free-movement decision to the changing composition of the Hazard deck.** It answers three practical questions:
 
 1. How many Hazard cards does each route actually draw?
-2. How does the chance of seeing creatures change as kill MPs remove them from the Hazard cycle?
+2. How does the chance of seeing creatures change as defeated creature cards leave the Hazard cycle?
 3. When is a Haven recovery stop worth the extra Hazard draw?
 
 Use it after the Book of Mazarbul campaign walkthrough and the [Hazard Deck Attrition Lab]({{ '/scenarios/hazard-deck-attrition-lab/' | relative_url }}). The active Hero and Hazard lists stay unchanged.
@@ -42,7 +42,7 @@ The active 30-card list starts with:
 - **16 creatures:** Cave Worm ×3, Giant Spiders ×3, Lesser Spiders ×3, Neeker-breekers ×2, Wargs ×2, Watcher in the Water ×3.
 - **14 non-creatures:** Despair of the Heart ×3, Full of Froth and Rage ×3, River ×2, Seized by Terror ×2, Twilight ×2, Wake of War ×2.
 
-The table below models a fresh shuffle after zero, four, eight or twelve creature kill MPs have been earned in a full scoring game. The model assumes all 14 non-creature cards remain in the Hazard cycle and that the stated number of defeated creatures has been removed to the Hero MP pile.
+The table below models a fresh shuffle after zero, four, eight or twelve creature cards have been defeated and removed from the Hazard cycle in a full scoring game. The model assumes all 14 non-creature cards remain in the Hazard cycle and that the stated number of defeated creatures has been moved to the Hero MP pile. The number of creatures defeated is not necessarily the same as the number of kill MPs earned, because individual creatures can have different printed kill-MP values.
 
 This is a **fresh-shuffle snapshot**, not a prediction of the next two turns in a live game. If the Hazard deck has not been exhausted, the next draw comes from the remaining draw pile; cards already drawn are in the discard, and defeated creatures are in the Hero MP pile. The exact next hand therefore depends on the cards in the previous draw.
 
@@ -140,8 +140,8 @@ For the exact movement and site-card route references, see [Moria → Blue Mount
 ## 7. Practice — answer before opening the key
 
 1. A five-Dwarf company moves to Moria with a fresh Hazard deck. How many cards are drawn, what is its base Hazard Limit, and what is the expected number of creatures in the draw?
-2. On a fresh shuffle after eight creature kill MPs, what is the expected number of creatures in a six-card Goblin-gate draw? What is the chance of at least five creature cards?
-3. After twelve creature kills, what is the chance of seeing at least one Despair in a fresh four-card Blue Mountain draw, assuming all three Despairs remain in the cycle?
+2. On a fresh shuffle after eight creature cards have been defeated and removed from the cycle, what is the expected number of creatures in a six-card Goblin-gate draw? What is the chance of at least five creature cards?
+3. After twelve creature cards have been defeated and removed, what is the chance of seeing at least one Despair in a fresh four-card Blue Mountain draw, assuming all three Despairs remain in the cycle?
 4. Why is Moria → Blue Mountain not legal as one normal Region Movement? Name two legal two-leg plans.
 5. The company is badly wounded. Is saving two Hazard draws automatically better than recovering at Rivendell? Explain the trade-off.
 6. If the first route leg draws and discards six cards but does not exhaust the Hazard deck, can you use the fresh-shuffle table as the exact prediction for the second leg? Why not?
