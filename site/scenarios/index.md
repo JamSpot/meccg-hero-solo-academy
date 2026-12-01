@@ -13,6 +13,8 @@ The first Game 1 review exposed a common beginner trap: the Hero player and the 
 
 After your first game and the movement lesson, complete the [Hero Resource Timing Workshop]({{ '/scenarios/hero-resource-practice/' | relative_url }}) and its separate [model answer]({{ '/scenarios/hero-resource-practice/answer-key/' | relative_url }}). It checks which starting Dwarf can use each Resource, the real limitations of Not at Home and Marvels Told, the extra Hazard slot created by Hundreds of Butterflies, and a two-leg non-Haven route to store Book of Mazarbul.
 
+Then complete the [Creature Keying & Defence Lab]({{ '/scenarios/watcher-neeker-lab/' | relative_url }}) and its [model answer]({{ '/scenarios/watcher-neeker-lab/answer-key/' | relative_url }}). It corrects the double-Wilderness key on Watcher in the Water, compares Watcher with Neeker-breekers, tests Full of Froth and Rage with Wake of War, and works through Concealment, River, Cram and the limits of Not at Home.
+
 For the Great-road card in the fixed Hero list, use the optional [Great-road Solo Draw Lab]({{ '/scenarios/great-road-solo-lab/' | relative_url }}) and its [model answer]({{ '/scenarios/great-road-solo-lab/answer-key/' | relative_url }}). It explains why Moria's eight-card solo draw can rise to fourteen under the Academy's working Great-road interpretation, while the five-card Hazard Limit stays unchanged.
 
 Use the [Resource Route Planner]({{ '/scenarios/resource-route-planner/' | relative_url }}) and its [model answer]({{ '/scenarios/resource-route-planner/answer-key/' | relative_url }}) to turn the Challenge Deck C Resource target list into a focused campaign: Book first, optional Gollum, and later faction or item objectives only when the route justifies them.
