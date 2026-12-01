@@ -71,7 +71,7 @@ The following audit uses the exact locked Academy Hazard list. “Conditional”
 | Neeker-breekers | 2 | Legal | Legal | Wilderness or Border-land region key |
 | Wargs | 2 | Legal | Legal | Wilderness or Border-land region key |
 | Cave Worm | 3 | No | No | None of its named-region keys is present |
-| Watcher in the Water | 3 | No | No | No Coastal Sea key and the site is not Moria |
+| Watcher in the Water | 3 | **Legal** | **Legal** | Both paths contain at least two Wilderness regions; the Coastal Sea key is an alternative, and Moria is an additional site key |
 | Seized by Terror | 2 | No | **Legal** | Only the Region Movement path contains a Dark-domain |
 | Despair of the Heart | 3 | Conditional | Conditional | Needs an eligible character |
 | Full of Froth and Rage | 3 | Conditional | Conditional | Needs a Spider or Animal attack |
@@ -79,7 +79,7 @@ The following audit uses the exact locked Academy Hazard list. “Conditional”
 | Wake of War | 2 | Conditional | Conditional | Needs Wolf, Spider or Animal attacks |
 | Twilight | 2 | No target in baseline | No target in baseline | The fixed Hero main deck has no Environment in play |
 
-The four legal creature types contribute **10 of the 16 creature copies** on either route. The two Region Movement-only Seized by Terror copies raise the number of potentially live Hazard copies from **20/30** to **22/30**. These are card-text legality counts, not guaranteed draws; conditional events still need their target and the Hazard player can play no more than the company's Hazard Limit.
+The five legal creature types contribute **13 of the 16 creature copies** on either route. The two Region Movement-only Seized by Terror copies raise the number of potentially live Hazard copies from **23/30** to **25/30**. These are card-text legality counts, not guaranteed draws; conditional events still need their target and the Hazard player can play no more than the company's Hazard Limit.
 
 On a fresh 30-card Hazard deck, a six-card solo draw has a **36.6%** chance of containing at least one of the two Seized by Terror copies:
 
