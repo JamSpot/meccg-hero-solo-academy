@@ -54,6 +54,8 @@ For this drill, the solo Hazard side has drawn:
 
 The company draws up to two Hero cards separately. The Hazard side has drawn six cards but may play no more than five because the company's base Hazard Limit is five.
 
+**Additional route check:** Watcher in the Water is also legal on both paths. Each path contains at least two Wilderness regions, satisfying its `{w}{w}` key; a Coastal Sea is not required as well. It is not in this constructed six-card hand, but include it when auditing a real draw.
+
 ## Your tasks
 
 1. Is Starter Movement legal? Is the four-region Region Movement route legal? Explain why.
