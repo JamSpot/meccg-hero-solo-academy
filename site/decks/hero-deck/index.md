@@ -672,3 +672,18 @@ The fixed 30-Resource list already has two Major Items that can be played at **S
 - **Hauberk of Bright Mail:** a Warrior gets +2 body, 2 MP and 1 corruption point.
 
 This is a later optional expedition, not a replacement for the Book mission. The route comparison matters because the printed Lórien Starter path avoids Seized by Terror, while a legal four-region route through Southern Mirkwood exposes the company to it. Use the [Sarn Goriwing route comparison]({{ '/routes/sarn-goriwing/' | relative_url }}) before deciding whether the item reward justifies the trip. Keep the Resource list unchanged through the first three baseline games.
+
+## Defensive Resource coverage against the fixed Hazard deck
+
+The defensive cards are not interchangeable. Check the whole attack and the skill or target restriction before spending one.
+
+| Resource | What it actually does | Starting-company access | Main cost or limitation |
+|---|---|---|---|
+| **Concealment ×3** | A Scout taps to cancel one attack against his company. | Thorin II or Kíli can use it. | Cancels an entire attack, not just one strike; the Scout is tapped. |
+| **The Dwarves Are Upon You! ×2** | In a company containing Dwarves, all Dwarves receive +2 prowess and -1 body against the attack. | All five starting characters are Dwarves. | The -1 body matters: a strike that gets through can be more dangerous on the body check. It cannot be duplicated against the same attack. |
+| **Risky Blow ×1** | A Warrior gets +3 prowess and -1 body against one strike. | All five starting Dwarves are Warriors. | It protects one Warrior against one strike, not the whole company. |
+| **Not at Home ×2** | Cancels one Dragon, Drake or Troll attack only when it is an automatic attack or keyed to a site. Its alternative mode needs Gates of Morning in play. | No target on the core Rivendell–Moria–Goblin-gate–Blue Mountain route. | The route's site automatic attacks are Orcs. The active Hazard list's only Drake is Cave Worm, but Cave Worm is keyed to named regions such as Redhorn Gate, High Pass and Númeriador—not to a site. Watcher and Neeker-breekers are Animals; Wargs are Wolves. Gates of Morning is not in the active 30-Resource list and the sideboard is closed. |
+
+**Important first-play finding:** Not at Home is effectively inactive against the core teaching route and the locked Hazard draws used in the first Moria expedition. Do not count it as an answer to Cave Worm merely because Cave Worm is a Drake: a named-region key is not a site key. This is a reason to record how often the two copies sit unused, not a reason to change the historical baseline before the three controlled games. A later route or a deliberately changed sideboard may create a legal Dragon/Drake/Troll or automatic-attack target.
+
+For the difference between a whole attack and one strike, practise the [Creature Keying & Defence Lab]({{ '/scenarios/watcher-neeker-lab/' | relative_url }}). It also shows why **Concealment** can cancel Watcher in the Water, while **Not at Home** cannot.
