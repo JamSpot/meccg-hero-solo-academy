@@ -36,6 +36,7 @@ This Academy teaches **conventional solo Hero play** in Middle-earth CCG: you co
   <li><strong>Practise the complete expedition decision.</strong> Join the Hero plan, route, Hazard choices and arrival decision in one exercise. <a href="{{ '/scenarios/expedition-decision-lab/' | relative_url }}">Open Step 9: Expedition Decision Lab →</a></li>
   <li><strong>Repeat and improve.</strong> Run the same first Moria expedition three times before changing the decks. <a href="{{ '/scenarios/baseline-three-game-scorecard/' | relative_url }}">Open Step 10A: Controlled Three-Game Baseline →</a> · <a href="{{ '/scenarios/solo-playtest/' | relative_url }}">Step 10B: Playtest and Debrief →</a></li>
   <li><strong>Understand the full scoring game's changing Hazard deck.</strong> Track how defeated creatures leave the Hazard cycle and make later draws more event-heavy. <a href="{{ '/scenarios/hazard-deck-attrition-lab/' | relative_url }}">Open Step 10C: Hazard Deck Attrition Lab →</a> · <a href="{{ '/scenarios/hazard-deck-attrition-lab/answer-key/' | relative_url }}">Model answer →</a></li>
+  <li><strong>Compare route draw pressure with deck attrition.</strong> Calculate Moria, Goblin-gate and Blue Mountain draws, then weigh the non-Haven route against Haven recovery. <a href="{{ '/scenarios/route-draw-attrition-lab/' | relative_url }}">Open Step 10D: Route Draw & Hazard Attrition Lab →</a> · <a href="{{ '/scenarios/route-draw-attrition-lab/answer-key/' | relative_url }}">Model answer →</a></li>
 </ol>
 
 ## What to do today
