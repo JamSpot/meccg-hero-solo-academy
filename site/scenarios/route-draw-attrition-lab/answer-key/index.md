@@ -22,9 +22,9 @@ The expected creature count in a fresh 8-card draw from 16 creatures in 30 cards
 
 The chance of at least five creature cards in that draw is **42.6%**. This is not the chance of five legal plays: route keys, target restrictions, conditions and timing still apply.
 
-## 2. Goblin-gate after eight creature kills
+## 2. Goblin-gate after eight creature defeats
 
-After eight creature kill MPs have been earned, the fresh-shuffle model has 8 creatures and 14 non-creature Hazards: 22 cards in total.
+After eight creature cards have been defeated and removed from the cycle, the fresh-shuffle model has 8 creatures and 14 non-creature Hazards: 22 cards in total. This is not a claim that those eight creatures necessarily awarded exactly eight kill MPs.
 
 A six-card draw has an expected creature count of:
 
@@ -34,9 +34,9 @@ The exact chance of at least five creature cards is **1.1%**.
 
 The 1.1% result is a count of creature cards only. It does not mean the Hazard side has a 1.1% chance of making five legal plays; non-creature Hazards can also occupy Hazard Limit slots.
 
-## 3. Despair after twelve creature kills
+## 3. Despair after twelve creature defeats
 
-After twelve creature kill MPs, the model has 4 creatures and 14 non-creature Hazards: 18 cards. If all three Despair copies remain in the Hazard cycle, the chance of seeing at least one in a four-card draw is:
+After twelve creature cards have been defeated and removed from the cycle, the model has 4 creatures and 14 non-creature Hazards: 18 cards. The exact MP total depends on the printed kill value of each creature. If all three Despair copies remain in the Hazard cycle, the chance of seeing at least one in a four-card draw is:
 
 **1 − [C(15,4) / C(18,4)] = 55.4%**
 
@@ -76,7 +76,7 @@ If the company is badly wounded, the Haven's recovery opportunity may be more va
 
 The table describes a new, fully shuffled Hazard cycle. In a live game, the first six drawn cards are no longer in the draw pile. Unplayed cards go to the Hazard discard under the Academy's adopted supplementary procedure; defeated creatures in scoring mode go to the Hero MP pile. If the draw deck has not been exhausted, the next company draws from the cards still in that draw pile, not from a newly shuffled mixture.
 
-Therefore, record the actual draw pile, Hazard discard, cards in play and creature kill MPs. Only use the fresh-shuffle table when the Hazard discard has been recycled and the stated number of defeated creatures has been removed from the cycle.
+Therefore, record the actual draw pile, Hazard discard, cards in play and number of creature cards removed from the cycle. Only use the fresh-shuffle table when the Hazard discard has been recycled and the stated number of defeated creatures has been removed from the cycle.
 
 ## The strategic conclusion
 
