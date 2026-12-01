@@ -51,7 +51,7 @@ For each route, mark each creature as legal or not legal. A creature must still 
 3. Lesser Spiders — Wilderness key.
 4. Neeker-breekers — Wilderness key.
 5. Wargs — Wilderness key.
-6. Watcher in the Water — two Wilderness plus Coastal Sea, or its explicit Moria permission.
+6. Watcher in the Water — double Wilderness **or** Coastal Sea, plus its explicit Moria permission.
 
 ### Fixed four-card Hazard hand
 
@@ -68,7 +68,7 @@ Then answer:
 
 - Why can Cave Worm be played on the first Starter leg but not the Grey Havens → Rivendell leg?
 - Why does the direct Region Movement expose both Cave Worm and Giant Spiders?
-- Why is Watcher in the Water not legal on any of these routes?
+- Why is Watcher in the Water legal on the direct Region route and the Grey Havens → Rivendell leg, but not on Blue Mountain → Grey Havens?
 - Why is Seized by Terror not legal even though the company is moving through three regions on Plan A?
 
 ## The captain's decision
