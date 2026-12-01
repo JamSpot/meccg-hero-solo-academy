@@ -54,13 +54,13 @@ The opening Book campaign uses:
 2. Moria → Goblin-gate: Redhorn Gate → Hollin → Rhudaur → High Pass.
 3. Goblin-gate → Blue Mountain Dwarf-hold: High Pass → Rhudaur → Arthedain → Númeriador.
 
-All three paths contain Wilderness, but **Watcher in the Water is not a generic double-Wilderness creature**. Its printed key requires two Wilderness regions plus a Coastal Sea, or it may be played at Moria. It is therefore legal on the first leg through the explicit Moria permission, but not on the later two legs.
+All three paths contain at least two Wilderness regions. Watcher in the Water is legal on all three through its double-Wilderness key; its Coastal Sea key is an alternative and Moria is an additional explicit site key.
 
 On these three opening routes:
 
 - **Seized by Terror ×2** is inactive because none of the paths contains a Shadow-land or Dark-domain. A Shadow-hold site symbol is not a Shadow-land region symbol.
 - **Twilight ×2** has no target because the active Hero main deck has no Environment and the sideboard is closed.
-- **Watcher in the Water ×3** is legal only on the Moria leg; it is route-inactive on the Goblin-gate and Blue Mountain legs.
+- **Watcher in the Water ×3** is legal on all three core legs through double Wilderness; Moria is an additional site key.
 
 These cards are not universally dead. The corrected Hero Location deck also includes **The Wind Throne**, whose site path from Lórien contains a Shadow-land and whose named region is Grey Mountain Narrows. That route makes Seized by Terror and Cave Worm legal, but not Watcher in the Water or Giant Spiders. The full audit is in the [Location Deck Legality & Wind Throne Lab]({{ '/scenarios/location-deck-legality-lab/' | relative_url }}).
 
@@ -86,7 +86,7 @@ The five-Dwarf company has a base Hazard Limit of five in these examples. The so
 For the first three routes, the inactive-card counts are:
 
 - **Moria:** Seized by Terror ×2 and Twilight ×2 = 4.
-- **Goblin-gate / Blue Mountain:** Watcher in the Water ×3, Seized by Terror ×2 and Twilight ×2 = 7.
+- **Goblin-gate / Blue Mountain:** Seized by Terror ×2 and Twilight ×2 = 4.
 
 For The Wind Throne route, the eight inactive cards are Giant Spiders ×3, Watcher in the Water ×3 and Twilight ×2. Seized by Terror is now legal because the printed site path includes a Shadow-land.
 
@@ -191,7 +191,7 @@ Do not change the Wizard choice or Hero Resources at the same time. If the varia
 
 Complete the [Hazard Deck Balance Lab — model answer]({{ '/scenarios/hazard-deck-balance-lab/answer-key/' | relative_url }}) only after attempting these questions:
 
-1. Why is Watcher in the Water legal at Moria but not on the Goblin-gate or Blue Mountain legs?
+1. How does Watcher in the Water key on all three core legs, and why is a Coastal Sea not needed when the site path contains two Wilderness regions?
 2. Why are Seized by Terror and Twilight inactive on the three opening routes, but Seized by Terror legal on the Wind Throne route?
 3. Why is Arouse Minions legal at Moria and Goblin-gate but not Blue Mountain or The Wind Throne?
 4. Why is Arouse Denizens the matching candidate for The Wind Throne?
