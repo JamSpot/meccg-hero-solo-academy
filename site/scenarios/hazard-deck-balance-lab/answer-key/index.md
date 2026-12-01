@@ -13,7 +13,7 @@ On the three initial Book routes:
 
 - **Seized by Terror ×2** is inactive because the routes are Wilderness-only. Moria and Goblin-gate are **Shadow-holds** (site type), not **Shadow-lands** (region type).
 - **Twilight ×2** has no Environment target because the active Hero main deck has no Environment and the sideboard is closed.
-- **Watcher in the Water ×3** is legal on Rivendell → Moria through its explicit Moria permission, but not on the Goblin-gate or Blue Mountain legs. Its other key requires two Wilderness regions **plus a Coastal Sea**.
+- **Watcher in the Water ×3** is legal on all three core legs through its double-Wilderness key. Its Coastal Sea key is an alternative, and Moria is an additional explicit site key.
 
 The corrected Hero Location deck includes The Wind Throne. Its site path from Lórien contains a Shadow-land, so **Seized by Terror becomes legal** there. The Wind Throne route does not make Watcher legal: it has only one Wilderness, no Coastal Sea and is not Moria. A different route can change the live-card count; never label Seized by Terror universally dead.
 
