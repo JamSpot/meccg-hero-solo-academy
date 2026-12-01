@@ -61,7 +61,7 @@ The declared path is three Wilderness regions and includes the names Númeriador
 | Lesser Spiders ×3 | Legal by Wilderness |
 | Neeker-breekers ×2 | Legal by Wilderness |
 | Wargs ×2 | Legal by Wilderness |
-| Watcher in the Water ×3 | Not legal: no Coastal Sea and the destination is not Moria |
+| Watcher in the Water ×3 | Legal via the double-Wilderness key |
 | Seized by Terror ×2 | Not legal: no Shadow-land or Dark-domain |
 | Despair of the Heart ×3 | Conditional: may target an eligible non-Wizard Dwarf |
 | Full of Froth and Rage ×3 | Conditional: requires a Spider or Animal attack |
@@ -91,7 +91,7 @@ Grey Havens is a Haven, so use the Blue Mountain Dwarf-hold origin draw numbers 
 
 The site path has one Wilderness and one Free-domain. Cave Worm can still be keyed to the named origin region Númeriador. Giant Spiders cannot use double Wilderness on this leg.
 
-The route has **10 route-legal creature copies**: Cave Worm ×3, Lesser Spiders ×3, Neeker-breekers ×2 and Wargs ×2.
+The route has **16 route-legal creature copies**: all six creature families. Watcher in the Water is legal via the double-Wilderness key.
 
 ### Leg 2 — Grey Havens → Rivendell
 
@@ -107,7 +107,7 @@ Rivendell is again the destination Haven, so the normal draw numbers come from t
 | Five-Dwarf base Hazard Limit | **5** |
 | Site automatic attack at Rivendell | None |
 
-The two-Wilderness path makes Giant Spiders legal. Cave Worm is not keyed to Lindon or Rhudaur, so it is not legal on this second leg. The route has **10 route-legal creature copies**: Giant Spiders ×3, Lesser Spiders ×3, Neeker-breekers ×2 and Wargs ×2.
+The two-Wilderness path makes both Giant Spiders and Watcher in the Water legal. Cave Worm is not keyed to Lindon or Rhudaur, so it is not legal on this second leg. The route has **13 route-legal creature copies**: Giant Spiders ×3, Lesser Spiders ×3, Neeker-breekers ×2, Wargs ×2 and Watcher in the Water ×3.
 
 Across the two phases the Hazard side draws **10 cards in total** (four, then six). These are separate draws on separate turns, with a fresh Hazard Limit calculation for each phase. Do not combine them into one ten-card draw or one ten-play allowance.
 
@@ -118,7 +118,7 @@ Across the two phases the Hazard side draws **10 cards in total** (four, then si
 | Turns to Rivendell | **1** | **2** |
 | Solo Hazard cards drawn | **4** | **10** |
 | Hazard phases | 1 | 2 |
-| Route-legal creature copies | 13 on the direct route | 10 on each leg |
+| Route-legal creature copies | 16 on the direct route | 10 on the first leg; 13 on the second |
 | Double Wilderness exposed? | Yes | Only on Grey Havens → Rivendell |
 | Cave Worm by Númeriador | Yes | Only on Blue Mountain → Grey Havens |
 | Automatic attack at destination | None | None |
