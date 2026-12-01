@@ -44,6 +44,7 @@ Use the visible header menu on every page to switch sections. This map also link
 - [Rivendell → Moria]({{ '/routes/rivendell-moria/' | relative_url }})
 - [Moria → Blue Mountain Dwarf-hold]({{ '/routes/moria-blue-mountain/' | relative_url }})
 - [Blue Mountain Dwarf-hold → Rivendell]({{ '/routes/blue-mountain-rivendell/' | relative_url }})
+- [Route Draw & Hazard Attrition Lab]({{ '/scenarios/route-draw-attrition-lab/' | relative_url }}) — compare 4/6/8-card solo draws and the Moria → Blue Mountain route choices
 - [Iron Hill Dwarf-hold Expedition]({{ '/routes/iron-hill-expedition/' | relative_url }})
 - [Lórien → Sarn Goriwing]({{ '/routes/sarn-goriwing/' | relative_url }}) — same destination, different site paths and Hazard keys — Starter versus Region Movement and route-dependent Hazard keys
 - [Site Path Tactics Lab]({{ '/scenarios/site-path-tactics-lab/' | relative_url }}) — Starter vs Region Movement and Hazard keying
