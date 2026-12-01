@@ -546,3 +546,20 @@ The normal Hazard draw is 2 on both routes, so the solo Hazard draw is six on bo
 The site is a useful destination for Durin's Axe or Hauberk of Bright Mail. It has an Orc automatic attack of three strikes at 5 if entered, separate from the Hazard Limit. Óin is the starting company's only Ranger, so a successful Seized by Terror against him can make River impossible to cancel and deny the Site Phase.
 
 For the full card-by-card audit, see [Lórien → Sarn Goriwing]({{ '/routes/sarn-goriwing/' | relative_url }}) and complete the [Sarn Goriwing Route & Hazard Lab]({{ '/scenarios/sarn-goriwing-route-lab/' | relative_url }}) with its [model answer]({{ '/scenarios/sarn-goriwing-route-lab/answer-key/' | relative_url }}).
+
+## Site-path example — why Watcher in the Water is not a Moria-only threat
+
+A route's site path can make a creature legal even when the destination is not the site named on the creature.
+
+**Watcher in the Water** has the keys `{w}{w}{c}` and the text also permits it at Moria. Read those as alternatives: two Wilderness regions, or a Coastal Sea, or the explicit Moria permission. It does not need two Wilderness regions and a Coastal Sea together.
+
+Examples:
+
+- **Rivendell → Moria:** Rhudaur, Hollin and Redhorn Gate are three Wilderness regions. Watcher is legal by double Wilderness (and it also has the Moria permission).
+- **Moria → Goblin-gate:** the four-region path is all Wilderness, so Watcher is legal even though the destination is not Moria.
+- **Goblin-gate → Blue Mountain Dwarf-hold:** the four-region path is all Wilderness, so Watcher is legal.
+- **Blue Mountain → Grey Havens by Starter Movement:** the printed path is Free-domain → Wilderness. Only one Wilderness appears, so Watcher is not legal by that key; there is no Coastal Sea and the destination is not Moria.
+- **Grey Havens → Rivendell by Starter Movement:** the printed path is Wilderness → Wilderness → Free-domain. Watcher is legal by double Wilderness.
+- **Lórien → Sarn Goriwing:** both the printed Starter path and the alternative Region Movement path contain at least two Wilderness regions, so Watcher is legal on either route.
+
+This is why you must count repeated region symbols rather than reading the symbols as a single combined checklist. The official rule says that repeated copies of a region-type symbol require at least that many matching regions in the site path; a different symbol on the same creature card can be another legal key. Check the [Route Exposure Matrix]({{ '/scenarios/route-exposure-matrix/' | relative_url }}) and practise with the [Creature Keying & Defence Lab]({{ '/scenarios/watcher-neeker-lab/' | relative_url }}).
