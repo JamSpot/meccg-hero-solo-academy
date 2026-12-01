@@ -467,3 +467,40 @@ The route also makes the River/Seized combination strategically important becaus
 Arouse Minions is a possible later experiment at Sarn Goriwing because the site is a Shadow-hold; it would raise the Orc automatic attack from three strikes at 5 to three strikes at 8. It is not in the fixed deck. Arouse Denizens is not legal at this site because Sarn Goriwing is not a Ruins & Lairs.
 
 Work through the [Sarn Goriwing Route & Hazard Lab]({{ '/scenarios/sarn-goriwing-route-lab/' | relative_url }}) and its [model answer]({{ '/scenarios/sarn-goriwing-route-lab/answer-key/' | relative_url }}) before considering a future Hazard variant.
+
+## Route-keying correction — Watcher in the Water and the support events
+
+The printed symbols on **Watcher in the Water** are `{w}{w}{c}`. They are alternative keys:
+
+- `{w}{w}`: the company moves through at least **two Wilderness regions** in its site path;
+- `{c}`: the site path contains a Coastal Sea;
+- the card text also expressly allows it to be played **at Moria**.
+
+It does **not** require two Wilderness regions *and* a Coastal Sea. The two identical Wilderness symbols mean that two matching Wilderness regions are needed if you use that key. The Coastal Sea symbol is a separate alternative. This follows the official creature-keying rule: match a printed region or site key to the company's site path or new site, and satisfy the number of repeated region symbols.
+
+That correction matters to the Academy's routes:
+
+| Route / site path | Watcher in the Water |
+|---|---|
+| Rivendell → Moria: Rhudaur → Hollin → Redhorn Gate (`{w}{w}{w}`) | Legal by double Wilderness; Moria is an additional key |
+| Moria → Goblin-gate: Redhorn Gate → Hollin → Rhudaur → High Pass (`{w}{w}{w}{w}`) | Legal by double Wilderness |
+| Goblin-gate → Blue Mountain: High Pass → Rhudaur → Arthedain → Númeriador (`{w}{w}{w}{w}`) | Legal by double Wilderness |
+| Blue Mountain → Rivendell: Númeriador → Arthedain → Rhudaur (`{w}{w}{w}`) | Legal by double Wilderness |
+| Blue Mountain → Grey Havens Starter path (`{f}{w}`) | Not legal: only one Wilderness, no Coastal Sea, and not Moria |
+| Grey Havens → Rivendell Starter path (`{w}{w}{f}`) | Legal by double Wilderness |
+| Lórien → Sarn Goriwing Starter path (`{w}{b}{w}{w}`) | Legal by double Wilderness |
+| Lórien → Sarn Goriwing Region path (`{w}{b}{d}{w}`) | Legal by double Wilderness |
+
+On each of the three connected core Region Movement legs, all six creature families in the fixed Hazard deck are route-legal: Cave Worm has a named-region key on each leg, and the other five families have matching region-type keys. That is **16 of 16 creature copies potentially keyable**, not a guarantee that they will be drawn or that every attack will be the best play. The [corrected Route Exposure Matrix]({{ '/scenarios/route-exposure-matrix/' | relative_url }}) gives the full card-by-card audit.
+
+### Full of Froth and Rage + Wake of War
+
+- **Full of Froth and Rage** gives +2 prowess to Spider and Animal attacks.
+- **Wake of War** gives +1 strike and +1 prowess to Wolf, Spider and Animal attacks. The stronger Wolf bonus requires Doors of Night, which is absent from this baseline.
+- **Watcher in the Water** and **Neeker-breekers** each say that each character faces one strike. Under the official combat clarification, an attack with this wording is not given extra strikes by a general strike-count modifier. Wake of War's +1 prowess still applies.
+- With both support events in play, Watcher and Neeker-breekers each receive +3 prowess, but still one strike per affected character.
+- **Wargs** are Wolves: Wake of War gives Wargs +1 strike and +1 prowess, while Full of Froth and Rage does not apply.
+
+The practical difference between these attacks is substantial. Watcher gives one strike to every character, including a Wizard. Neeker-breekers excludes Wizards and Ringwraiths, uses each affected character's mind as the strike's prowess, and turns a would-be wound into a tap rather than a body check. Wargs has two ordinary strikes, so Wake's extra strike does increase its attack.
+
+Work through the [Creature Keying & Defence Lab]({{ '/scenarios/watcher-neeker-lab/' | relative_url }}) before deciding which attack-support package is strongest for a particular company.
