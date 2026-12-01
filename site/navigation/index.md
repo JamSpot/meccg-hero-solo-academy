@@ -59,6 +59,7 @@ Use the visible header menu on every page to switch sections. This map also link
 - [Practice Scenarios]({{ '/scenarios/' | relative_url }})
 - [First Session Practice Workbook]({{ '/scenarios/first-session/' | relative_url }})
 - [Blue Mountain Return & Haven Choice Lab]({{ '/scenarios/blue-mountain-return-lab/' | relative_url }})
+- [Route Draw & Hazard Attrition Lab]({{ '/scenarios/route-draw-attrition-lab/' | relative_url }}) · [Model answer]({{ '/scenarios/route-draw-attrition-lab/answer-key/' | relative_url }})
 - [Sarn Goriwing Route & Hazard Lab]({{ '/scenarios/sarn-goriwing-route-lab/' | relative_url }}) · [Model answer]({{ '/scenarios/sarn-goriwing-route-lab/answer-key/' | relative_url }}) · [Model answer]({{ '/scenarios/blue-mountain-return-lab/answer-key/' | relative_url }})
 - [Hero Opening Hand & Access Lab]({{ '/scenarios/hero-opening-hand-lab/' | relative_url }}) · [Model answer]({{ '/scenarios/hero-opening-hand-lab/answer-key/' | relative_url }})
 - [Hero Resource Timing Workshop]({{ '/scenarios/hero-resource-practice/' | relative_url }})
