@@ -143,7 +143,7 @@ Keep the 30-card baseline unchanged for the first three games. Only if the recor
 ## Five practice scenarios
 
 **1 — Eight drawn, only three legal.** A five-character company moves to Moria. Eight cards are drawn under the solo procedure, but only three currently have legal plays.  
-**Model approach:** play only legal cards, up to the Hazard Limit, following the selected procedure's instruction to play as many drawn Hazards as possible. Do not turn an illegal card into a legal one to fill a slot.
+**Model approach:** the printed *The Wizards* solitaire procedure says to play as many of the drawn Hazard cards as possible within the company's Hazard Limit, choosing the plays that are most disadvantageous for the Hero company. So if exactly three cards have legal plays and the limit is five, play those three; do not invent targets or keys for the other five. If more than five are legal, choose the most damaging legal combination. This is a specific solitaire instruction, not a general multiplayer rule. See the [printed solitaire rules in The Wizards rulebook]({{ 'https://www.meccg.es/meta/rules/original/1%20-%20METW%20Rulesbook.pdf#page=66' }}), alongside the [current consolidated rules]({{ 'https://www.councilofelrond.org/rules/' }}).
 
 **2 — Two routes, same destination.** Both routes are legal, but one exposes more named regions while the other leaves a better next position.  
 **Model approach:** compare creature keying, the objective, company condition and next position. The site path matters for Hazard keying; it does not itself move the company.
