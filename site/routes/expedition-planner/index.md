@@ -5,7 +5,10 @@ title: Expedition Planner — Table Worksheet
 
 # Expedition Planner — Table Worksheet
 
-Use this page before every expedition. It turns the Hero player's plan and the solo Hazard player's response into one auditable sequence. You can use it with the physical region cards and the Academy's teaching decks; no proxies or extra cards are required.
+Use this page before every expedition.
+
+> **First game?** Use the [First Expedition Table Sheet]({{ '/routes/first-expedition-sheet/' | relative_url }}) for a compact, print-friendly sequence that joins the fixed decks, Rivendell–Moria route, solo draw, Hazard Limit and Moria entry decision.
+ It turns the Hero player's plan and the solo Hazard player's response into one auditable sequence. You can use it with the physical region cards and the Academy's teaching decks; no proxies or extra cards are required.
 
 The Academy uses **Region Movement** as the formal term. “Free movement” is a convenient teaching phrase, not permission to ignore adjacency, the region limit or the site-path rules.
 
