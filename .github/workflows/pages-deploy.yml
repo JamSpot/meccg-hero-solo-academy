@@ -58,6 +58,7 @@ jobs:
           test -f _site/reference/solo-ruleset/index.html
           test -f _site/routes/index.html
           test -f _site/routes/expedition-planner/index.html
+          test -f _site/routes/first-expedition-sheet/index.html
           test -f _site/routes/iron-hill-expedition/index.html
           test -f _site/routes/iron-hill-expedition/answer-key/index.html
           test -f _site/scenarios/index.html
@@ -135,6 +136,7 @@ jobs:
           grep -q 'iron-hill-expedition' _site/index.html
           grep -q 'iron-hill-expedition' _site/navigation/index.html
           grep -q 'iron-hill-expedition' _site/routes/index.html
+          grep -q 'first-expedition-sheet' _site/routes/expedition-planner/index.html
           grep -q 'iron-hill-expedition' _site/reference/free-movement/index.html
           grep -q 'iron-hill-expedition' _site/decks/hero-deck/index.html
           grep -q 'iron-hill-expedition' _site/decks/hazard-deck/index.html
