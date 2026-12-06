@@ -563,3 +563,50 @@ Examples:
 - **Lórien → Sarn Goriwing:** both the printed Starter path and the alternative Region Movement path contain at least two Wilderness regions, so Watcher is legal on either route.
 
 This is why you must count repeated region symbols rather than reading the symbols as a single combined checklist. The official rule says that repeated copies of a region-type symbol require at least that many matching regions in the site path; a different symbol on the same creature card can be another legal key. Check the [Route Exposure Matrix]({{ '/scenarios/route-exposure-matrix/' | relative_url }}) and practise with the [Creature Keying & Defence Lab]({{ '/scenarios/watcher-neeker-lab/' | relative_url }}).
+
+## 9. Route-planning worked audit — legality, exposure and draw are three different checks
+
+Use this before every first-play expedition. It prevents a common planning error: treating the route, the creature-keying path and the number of cards drawn as though they were one rule.
+
+### Example: Rivendell to Moria
+
+| Check | Answer |
+|---|---|
+| Origin and destination | Rivendell (Rhudaur) → Moria (Redhorn Gate) |
+| Is Starter Movement available directly? | **No.** Moria lists Lórien, not Rivendell, as its nearest Haven. |
+| Is Region Movement available? | **Yes**, using Rhudaur → Hollin → Redhorn Gate, subject to the Region cards' adjacency. |
+| Region count | **3**. Both endpoint regions count toward the four-region maximum. |
+| When is the route's site path declared? | After the new site is revealed in the Movement/Hazard Phase. |
+| What does that site path determine? | Which region types and named regions can satisfy creature keys, subject to each card's exact text. |
+| Which site's number determines the normal Hazard draw? | **Moria**, because it is a non-Haven destination. The route's length does not change that number. |
+| Does the route change Moria's automatic attack? | No. The site's printed automatic attack is resolved only if the company enters during its Site Phase. |
+
+The Academy's solo draw formula is applied only after the normal rules identify the relevant site's Hazard number. In this example, Moria's normal Hazard number is 3, so the Academy's selected procedure draws 2 + (2 × 3) = **8** Hazard cards. The five-Dwarf company's base Hazard Limit is **5**. Eight cards drawn does not mean eight cards can be played.
+
+### Compare a different legal route to the same destination
+
+A route is not a promise that the printed site path on the destination card must be copied verbatim when using Region Movement. The official rules distinguish the movement declaration from the site path declared when the new site is revealed. A Region Movement site path may differ from the site's printed path, but it must have been a legal movement when declared in the Organization Phase.
+
+This gives the Hero player a meaningful tactical choice: compare the legal region sequences for their creature-key exposure, not merely their number of regions. It does **not** let you wait until after seeing the Hazard hand and invent an advantageous route. The route must already have been capable of being legal at declaration.
+
+### Four-question route audit
+
+Before revealing the destination, write down:
+
+1. **Legal movement:** Can the destination be reached by the movement type declared, using the actual adjacency information and no repeated region?
+2. **Declared site path:** Which region sequence will be declared, and which region types and names does it expose?
+3. **Draw and limit:** Which site supplies the normal Hazard draw number, what does the Academy solo procedure produce, and what is this company's separate Hazard Limit?
+4. **Arrival decision:** What is the objective, what automatic attack waits at the site, and can the company afford to enter in its likely condition?
+
+### Practice: identify the incorrect statement
+
+A five-Dwarf company moves from Rivendell to Moria by Region Movement using Rhudaur → Hollin → Redhorn Gate.
+
+- A. The route has three regions, including both endpoints.
+- B. The company declares its site path after Moria is revealed.
+- C. Choosing a different legal Region Movement path changes Moria's printed normal Hazard draw number.
+- D. The solo Hazard draw and the Hazard Limit are separate quantities.
+
+**Answer: C is incorrect.** The site card being moved to determines the normal Hazard draw for this non-Haven destination. A different legal Region Movement path can change creature-key exposure, but it does not change Moria's printed draw number. Under the Academy's solo procedure, the draw is then calculated from that normal number; the company's Hazard Limit is calculated separately.
+
+**Rules reference:** [Council of Elrond Official Rules — 2.II.7 and 2.IV.ii, 2.IV.v, 2.IV.vii](https://councilofelrond.org/rules/). The rules expressly distinguish valid movement, the declared site path, the site used for drawing, creature keying and the Hazard Limit. The doubled solo draw is an Academy solitaire procedure, not the standard multiplayer draw rule.
