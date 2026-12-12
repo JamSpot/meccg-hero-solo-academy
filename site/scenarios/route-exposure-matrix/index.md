@@ -134,3 +134,9 @@ Never change the route after seeing the Hazard hand, search the deck for a bette
 [Open the Expedition Decision Lab →]({{ '/scenarios/expedition-decision-lab/' | relative_url }})
 
 </div>
+
+
+## 6. Timed route-keying checkpoint
+
+For a focused rules drill, complete the new [Route Keying Checkpoint]({{ '/scenarios/route-keying-checkpoint/' | relative_url }}). It asks you to classify region keys, named-region keys, site-type keys and target conditions separately, then apply them to a constructed Moria draw. The answer explanations are included immediately after each exercise so the page can be used as a self-study lesson.
+
