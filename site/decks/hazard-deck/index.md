@@ -77,7 +77,7 @@ Both variants keep **16 creatures / 14 non-creature Hazards (53/47)** and add no
 - **Arouse Minions** is the correct automatic-attack modifier for a Shadow-hold or Dark-hold. It is relevant at Moria and Goblin-gate, but not at The Wind Throne.
 - **Arouse Denizens** is the correct modifier for a Ruins & Lairs. It is relevant at The Wind Throne, but not at Moria or Goblin-gate.
 - **Brigands** is a two-strike, 8-prowess Men creature keyed to Border-lands and Wilderness. If it wounds a character, the company discards one item of the defender's choice.
-- **Watcher in the Water** is a Moria / Coastal Sea threat, not a generic double-Wilderness creature. Replacing one copy preserves two copies for the Moria leg while freeing a slot for a broader route key.
+- **Watcher in the Water** has alternative keys: double Wilderness, Coastal Seas, or its special permission to be played at Moria. It is not Moria-only. Replacing one copy would reduce a route-legal threat on all three opening Wilderness legs.
 
 The Moria/Goblin-gate variant improves the campaign-wide route/target count from 26/30 to 27/30 across the three initial legs; the Wind Throne variant improves that route from 22/30 to 24/30. These are composition measures, not win probabilities. The detailed calculations are in the [Hazard Deck Balance Lab]({{ '/scenarios/hazard-deck-balance-lab/' | relative_url }}).
 
@@ -93,12 +93,12 @@ Use the [integrated Campaign Walkthrough]({{ '/games/campaign-walkthrough/' | re
 
 
 
-The detailed [Route Exposure Matrix]({{ '/scenarios/route-exposure-matrix/' | relative_url }}) checks every card against Rivendell → Moria, Moria → Goblin-gate and Goblin-gate → Blue Mountain. All three paths contain Wilderness, but **Watcher in the Water is not a generic double-Wilderness creature**: its card requires two Wilderness regions plus a Coastal Sea, or it may be played at Moria. It is legal on the first leg through the explicit Moria permission, but not on either later leg.
+The detailed [Route Exposure Matrix]({{ '/scenarios/route-exposure-matrix/' | relative_url }}) checks every card against Rivendell → Moria, Moria → Goblin-gate and Goblin-gate → Blue Mountain. All three declared Region Movement paths contain at least two Wilderness regions, so **Watcher in the Water can be keyed to double Wilderness on all three legs**. Its printed keys are alternatives: double Wilderness, Coastal Seas, or its special permission to be played at Moria. The Coastal Seas key does not have to be combined with the double-Wilderness key.
 
 | Cards | Copies | Status on the three opening legs |
 |---|---:|---|
 | Cave Worm, Giant Spiders, Lesser Spiders, Neeker-breekers, Wargs | 13 | Each has a legal key on all three legs: named region for Cave Worm, double Wilderness for Giant Spiders, and single Wilderness / other printed keys for the remaining creatures. |
-| Watcher in the Water | 3 | Legal on Rivendell → Moria through its explicit Moria permission; not legal on Moria → Goblin-gate or Goblin-gate → Blue Mountain because there is no Coastal Sea and the new site is not Moria. |
+| Watcher in the Water | 3 | Legal on all three declared Wilderness routes through its double-Wilderness key; it also has a separate permission to be played at Moria. Coastal Seas is an alternative key. |
 | Despair of the Heart | 3 | Live against eligible non-Wizard, non-Hobbit Dwarves. It cannot target Gandalf. |
 | Full of Froth and Rage | 3 | Live when a Spider or Animal attack is available. |
 | River | 2 | Live against the company's new site, subject to the Ranger response. |
@@ -139,7 +139,7 @@ The list is a mixture of creatures, ongoing attack support and disruption. Read 
 | **Lesser Spiders** | Spider; four strikes at 7 prowess. | Keys include Wilderness, Shadow-land and Ruins & Lairs site type. Moria and Goblin-gate are Shadow-holds, not Ruins & Lairs; on these routes the Wilderness region key is the relevant one. |
 | **Wargs** | Wolves; two strikes at 9 prowess. | Keys include Border-land, Wilderness and Shadow-land. Wake of War can improve Wolf attacks; Full of Froth and Rage does not affect Wolves. |
 | **Neeker-breekers** | Animal; each non-Wizard character faces one strike, with prowess equal to that character's mind. A character who would be wounded is only tapped; no body check is made. | Keys include Border-land, Wilderness, Shadow-land, Dark-domain and Ruins & Lairs site type. It does not affect Wizards. The one-strike-per-character wording matters when applying strike modifiers. |
-| **Watcher in the Water** | Animal; each character faces one strike at 8 prowess. | Requires two Wilderness regions plus a Coastal Sea, or may also be played at **Moria**. It is not a generic double-Wilderness creature; on the three opening routes it is legal only when Moria is the new site. |
+| **Watcher in the Water** | Animal; each character faces one strike at 8 prowess. | Alternative keys: **double Wilderness**, **Coastal Seas**, or the special permission to play it at **Moria**. For the double-Wilderness key, two Wilderness regions in the site path are required. Do not require a Coastal Sea as well. |
 
 ### Events and attack support
 
@@ -174,9 +174,9 @@ The solo draw is **2 + twice the normal Hazard draw**. The Hazard Limit remains 
 
 On **Rivendell → Moria** (Rhudaur → Hollin → Redhorn Gate), all three regions are Wilderness and Redhorn Gate is named. Cave Worm, Giant Spiders, Lesser Spiders, Wargs and Neeker-breekers are candidates under their respective keys. **Watcher in the Water is legal here because the new site is Moria**, which its card explicitly names. Despair of the Heart and River have their own target rules. Seized by Terror is not legal because there is no Shadow-land or Dark-domain region.
 
-On **Moria → Goblin-gate** (Redhorn Gate → Hollin → Rhudaur → High Pass), all four regions are Wilderness. The route makes Giant Spiders and the single-Wilderness creatures candidates and includes Redhorn Gate and High Pass for Cave Worm. **Watcher in the Water is not legal:** its non-Moria key requires a Coastal Sea as well as two Wilderness regions, and this route has no Coastal Sea. Seized by Terror is still illegal: Goblin-gate's site type is Shadow-hold [{S}], not a Shadow-land region [{s}].
+On **Moria → Goblin-gate** (Redhorn Gate → Hollin → Rhudaur → High Pass), all four regions are Wilderness. The route makes Giant Spiders and the single-Wilderness creatures candidates and includes Redhorn Gate and High Pass for Cave Worm. **Watcher in the Water is legal** through its double-Wilderness key: this path contains four Wilderness regions. A Coastal Sea is not additionally required. Seized by Terror is still illegal: Goblin-gate's site type is Shadow-hold [{S}], not a Shadow-land region [{s}].
 
-On **Goblin-gate → Blue Mountain Dwarf-hold** (High Pass → Rhudaur → Arthedain → Númeriador), all four regions are also Wilderness. The Wilderness-keyed creatures remain candidates, and Cave Worm can be keyed to High Pass or Númeriador. Watcher in the Water is not legal for the same reason as on the previous leg: no Coastal Sea and no Moria destination. The normal Hazard draw for Blue Mountain Dwarf-hold is one, so the solo draw is four. The site has no automatic attack.
+On **Goblin-gate → Blue Mountain Dwarf-hold** (High Pass → Rhudaur → Arthedain → Númeriador), all four regions are also Wilderness. The Wilderness-keyed creatures remain candidates, and Cave Worm can be keyed to High Pass or Númeriador. Watcher in the Water is legal through its double-Wilderness key: this path contains four Wilderness regions. A Coastal Sea is not additionally required. The normal Hazard draw for Blue Mountain Dwarf-hold is one, so the solo draw is four. The site has no automatic attack.
 
 The optional **Lórien → The Wind Throne** Starter Movement route has a different profile: Wilderness / Border-land / Shadow-land and a Ruins & Lairs destination. Seized by Terror is legal, Cave Worm can use Grey Mountain Narrows, and Arouse Denizens is the matching later automatic-attack modifier. Giant Spiders and Watcher in the Water are not legal on that route. See the [Location Deck Legality & Wind Throne Lab]({{ '/scenarios/location-deck-legality-lab/' | relative_url }}).
 
@@ -272,9 +272,9 @@ On the teaching route **Rivendell → Moria** using **Rhudaur → Hollin → Red
 | **Lesser Spiders** | Its keys include Wilderness and Shadow-land region types, plus a Ruins & Lairs [{R}] site key. The route exposes Wilderness. | Moria is a Shadow-hold [{S}], not a Ruins & Lairs site; this route makes the card a candidate via Wilderness, not via Moria's site type. |
 | **Wargs** | Its key includes Wilderness. | Check the Wolf attack text and whether Wake of War is active. |
 | **Neeker-breekers** | Its keys include Wilderness among its region-type keys; the route exposes Wilderness. | Moria is a Shadow-hold [{S}], not a Ruins & Lairs [{R}] site. The card is a candidate via Wilderness, not via Moria's site type. Read its one-strike-per-character wording exactly. |
-| **Watcher in the Water** | The card explicitly permits play at **Moria**. Its alternative region key requires two Wilderness regions **and** a Coastal Sea. | On this route, use the explicit Moria permission. Do not describe the card as a generic double-Wilderness creature. Check its one-strike-per-character wording. |
+| **Watcher in the Water** | Its keys are alternatives: **double Wilderness**, **Coastal Seas**, or the explicit permission to play it at **Moria**. | The route has at least two Wilderness regions, so the double-Wilderness key is sufficient; no Coastal Sea is needed. Check its one-strike-per-character wording. |
 
-The lesson is important: **route choice is also Hazard-deck choice**. Rhudaur → Hollin → Redhorn Gate exposes three Wilderness regions and names Redhorn Gate; arriving at Moria adds the explicit Moria option for Watcher in the Water. Moria itself is a Shadow-hold [{S}], not a Ruins & Lairs [{R}] site. The Hazard player must still obey the actual card text, timing, target restrictions and Hazard Limit.
+The lesson is important: **route choice is also Hazard-deck choice**. Rhudaur → Hollin → Redhorn Gate exposes three Wilderness regions and names Redhorn Gate; Watcher in the Water is already legal through its double-Wilderness key, with Moria as a separate additional permission. Moria itself is a Shadow-hold [{S}], not a Ruins & Lairs [{R}] site. The Hazard player must still obey the actual card text, timing, target restrictions and Hazard Limit.
 
 Practise this distinction with the [Site-Keying Workshop]({{ '/scenarios/site-keying-workshop/' | relative_url }}) before attempting the full [Hazard Legality Workshop]({{ '/scenarios/hazard-legality-workshop/' | relative_url }}). See the [official rules]({{ '/reference/solo-ruleset/' | relative_url }}) and [Challenge Deck C player aid](https://meccg.es/meta/cards/list/MECCG-CD-playeraid_v1.0.pdf).
 
@@ -284,13 +284,13 @@ The [Book of Mazarbul — Second Expedition workbook]({{ '/scenarios/book-journe
 
 | Leg | Declared Region Movement path | Normal Hazard draw | Solo draw | Main route keys to check |
 |---|---|---:|---:|---|
-| Moria → Goblin-gate | Redhorn Gate → Hollin → Rhudaur → High Pass | 2 | **6** | Cave Worm can use High Pass or Redhorn Gate; Giant Spiders uses double Wilderness; Lesser Spiders, Neeker-breekers and Wargs have single-region keys. Watcher in the Water is not legal. |
-| Goblin-gate → Blue Mountain Dwarf-hold | High Pass → Rhudaur → Arthedain → Númeriador | 1 | **4** | Cave Worm can use High Pass or Númeriador; Giant Spiders uses double Wilderness; Lesser Spiders, Neeker-breekers and Wargs have single-region keys. Watcher in the Water is not legal. |
+| Moria → Goblin-gate | Redhorn Gate → Hollin → Rhudaur → High Pass | 2 | **6** | Cave Worm can use High Pass or Redhorn Gate; Giant Spiders and Watcher in the Water use double Wilderness; Lesser Spiders, Neeker-breekers and Wargs have single-region keys. |
+| Goblin-gate → Blue Mountain Dwarf-hold | High Pass → Rhudaur → Arthedain → Númeriador | 1 | **4** | Cave Worm can use High Pass or Númeriador; Giant Spiders and Watcher in the Water use double Wilderness; Lesser Spiders, Neeker-breekers and Wargs have single-region keys. |
 
 **Important legality distinctions:**
 
 - **Seized by Terror** is not keyed by a Shadow-hold site. Its Shadow-land/Dark-domain region requirement is not met on either all-Wilderness route.
-- **Watcher in the Water** requires two Wilderness regions plus a Coastal Sea, or may be played at Moria. Neither later leg contains a Coastal Sea or ends at Moria, so do not play it on either leg.
+- **Watcher in the Water** is legal on both later legs through its double-Wilderness key. Its Coastal Seas key and Moria permission are alternatives, not extra requirements.
 - **Goblin-gate's Orc automatic attack** (three strikes at 6 prowess) is a separate site encounter. It happens only if the company enters; it is not one of the six drawn Hazards or one of the five Hazard Limit slots.
 - **Blue Mountain Dwarf-hold** is a Free-hold by site type but is the named Dwarf-hold required by Book of Mazarbûl. Its Hero site card has no automatic attack, but the company still faces the four-card solo Hazard draw on arrival.
 
