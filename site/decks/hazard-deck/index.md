@@ -106,9 +106,9 @@ The detailed [Route Exposure Matrix]({{ '/scenarios/route-exposure-matrix/' | re
 | Seized by Terror | 2 | Not legal on the three initial paths: all are Wilderness-only, with no Shadow-land or Dark-domain. |
 | Twilight | 2 | No target in the closed-sideboard baseline because no Environment is in play. |
 
-The route-active count is **26/30 on Rivendell → Moria** and **23/30 on each later leg**. Across the whole three-leg opening expedition, 26/30 cards have at least one route or target opportunity; the four that never become active anywhere on those three legs are Seized by Terror ×2 and Twilight ×2. On the later two legs, Watcher in the Water ×3 are additional route-inactive cards.
+The route-active count is **26/30 on each of the three opening legs**. Across the whole three-leg opening expedition, 26/30 cards have at least one route or target opportunity; the four that never become active anywhere on those three legs are Seized by Terror ×2 and Twilight ×2.
 
-The optional Hero **The Wind Throne** route changes that profile. Its site path from Lórien is Wilderness / Border-land / Shadow-land, and its site type is Ruins & Lairs. It makes Seized by Terror and Cave Worm legal, but not Giant Spiders or Watcher in the Water. The baseline has **22/30** route/target opportunities there. The [Location Deck Legality & Wind Throne Lab]({{ '/scenarios/location-deck-legality-lab/' | relative_url }}) gives the exact card-by-card audit.
+The optional Hero **The Wind Throne** route changes that profile. Its site path from Lórien is Wilderness / Border-land / Shadow-land, and its site type is Ruins & Lairs. It makes Seized by Terror and Cave Worm legal, but not Giant Spiders or Watcher in the Water: the path has only one Wilderness region, no Coastal Sea, and the destination is not Moria. The baseline has **22/30** route/target opportunities there. The [Location Deck Legality & Wind Throne Lab]({{ '/scenarios/location-deck-legality-lab/' | relative_url }}) gives the exact card-by-card audit.
 
 The [Iron Hill Expedition]({{ '/routes/iron-hill-expedition/' | relative_url }}) remains a supplementary map exercise: its route through Grey Mountain Narrows also makes Seized by Terror legal, while Arouse Minions is not legal at the Free-hold destination. The new Wind Throne route is different because it is now an actual Hero site in the corrected 15-card Location deck.
 
@@ -172,13 +172,13 @@ For the Dwarven Quest company, all five starting Dwarves are eligible. If a non-
 
 The solo draw is **2 + twice the normal Hazard draw**. The Hazard Limit remains separate. The site automatic attack is also separate from the Hazard plays.
 
-On **Rivendell → Moria** (Rhudaur → Hollin → Redhorn Gate), all three regions are Wilderness and Redhorn Gate is named. Cave Worm, Giant Spiders, Lesser Spiders, Wargs and Neeker-breekers are candidates under their respective keys. **Watcher in the Water is legal here because the new site is Moria**, which its card explicitly names. Despair of the Heart and River have their own target rules. Seized by Terror is not legal because there is no Shadow-land or Dark-domain region.
+On **Rivendell → Moria** (Rhudaur → Hollin → Redhorn Gate), all three regions are Wilderness and Redhorn Gate is named. Cave Worm, Giant Spiders, Lesser Spiders, Wargs and Neeker-breekers are candidates under their respective keys. **Watcher in the Water is legal here through its double-Wilderness key**; the Moria permission is an additional alternative. Despair of the Heart and River have their own target rules. Seized by Terror is not legal because there is no Shadow-land or Dark-domain region.
 
 On **Moria → Goblin-gate** (Redhorn Gate → Hollin → Rhudaur → High Pass), all four regions are Wilderness. The route makes Giant Spiders and the single-Wilderness creatures candidates and includes Redhorn Gate and High Pass for Cave Worm. **Watcher in the Water is legal** through its double-Wilderness key: this path contains four Wilderness regions. A Coastal Sea is not additionally required. Seized by Terror is still illegal: Goblin-gate's site type is Shadow-hold [{S}], not a Shadow-land region [{s}].
 
 On **Goblin-gate → Blue Mountain Dwarf-hold** (High Pass → Rhudaur → Arthedain → Númeriador), all four regions are also Wilderness. The Wilderness-keyed creatures remain candidates, and Cave Worm can be keyed to High Pass or Númeriador. Watcher in the Water is legal through its double-Wilderness key: this path contains four Wilderness regions. A Coastal Sea is not additionally required. The normal Hazard draw for Blue Mountain Dwarf-hold is one, so the solo draw is four. The site has no automatic attack.
 
-The optional **Lórien → The Wind Throne** Starter Movement route has a different profile: Wilderness / Border-land / Shadow-land and a Ruins & Lairs destination. Seized by Terror is legal, Cave Worm can use Grey Mountain Narrows, and Arouse Denizens is the matching later automatic-attack modifier. Giant Spiders and Watcher in the Water are not legal on that route. See the [Location Deck Legality & Wind Throne Lab]({{ '/scenarios/location-deck-legality-lab/' | relative_url }}).
+The optional **Lórien → The Wind Throne** Starter Movement route has a different profile: Wilderness / Border-land / Shadow-land and a Ruins & Lairs destination. Seized by Terror is legal, Cave Worm can use Grey Mountain Narrows, and Arouse Denizens is the matching later automatic-attack modifier. Giant Spiders and Watcher in the Water are not legal on that route because it has only one Wilderness region, no Coastal Sea, and does not end at Moria. See the [Location Deck Legality & Wind Throne Lab]({{ '/scenarios/location-deck-legality-lab/' | relative_url }}).
 
 This is the practical test of fair solo play: the Hazard side should exploit every legal key and target, but must not treat a Shadow-hold site as a Shadow-land region, or two Wilderness regions as a complete Watcher key when the Coastal Sea is missing.
 
@@ -294,7 +294,7 @@ The [Book of Mazarbul — Second Expedition workbook]({{ '/scenarios/book-journe
 - **Goblin-gate's Orc automatic attack** (three strikes at 6 prowess) is a separate site encounter. It happens only if the company enters; it is not one of the six drawn Hazards or one of the five Hazard Limit slots.
 - **Blue Mountain Dwarf-hold** is a Free-hold by site type but is the named Dwarf-hold required by Book of Mazarbûl. Its Hero site card has no automatic attack, but the company still faces the four-card solo Hazard draw on arrival.
 
-The optional Lórien → The Wind Throne route is different: its Shadow-land makes Seized by Terror legal, while its one Wilderness and lack of Coastal Sea leave Watcher in the Water illegal. The [Location Deck Legality & Wind Throne Lab]({{ '/scenarios/location-deck-legality-lab/' | relative_url }}) covers that route.
+The optional Lórien → The Wind Throne route is different: its Shadow-land makes Seized by Terror legal, while its one Wilderness, lack of Coastal Sea, and non-Moria destination leave Watcher in the Water illegal. The [Location Deck Legality & Wind Throne Lab]({{ '/scenarios/location-deck-legality-lab/' | relative_url }}) covers that route.
 
 The figures assume the corrected Hero site cards and a five-character company with no relevant modifiers. Recalculate the Hazard Limit if the company changes. The workbook and separate [model answer]({{ '/scenarios/book-journey/answer-key/' | relative_url }}) give the card-by-card exercise.
 
@@ -451,7 +451,7 @@ The return leg after storing Book of Mazarbûl is a useful test of whether the f
 
 The counts are copies in the fixed 16-creature package, not probabilities and not guaranteed draws. The Hazard player can only use cards actually drawn and must check every card's other conditions.
 
-This route also confirms two non-creature limits in the current package: Seized by Terror has no Shadow-land or Dark-domain to key to, and Watcher in the Water has neither its Coastal Sea requirement nor its explicit Moria permission. Despair of the Heart remains conditional on an eligible target; Full of Froth and Rage and Wake of War need their required creature attack.
+This route also confirms two non-creature limits in the current package: Seized by Terror has no Shadow-land or Dark-domain to key to, and Watcher in the Water has neither two Wilderness regions nor a Coastal Sea key nor its Moria permission on this route. Despair of the Heart remains conditional on an eligible target; Full of Froth and Rage and Wake of War need their required creature attack.
 
 **Deck decision:** do not alter the 30-card Hazard baseline for this route. It still offers a meaningful set of legal creatures on the direct return, but the four-card draw limits how many can be presented in one phase. Record the route in the first three games before considering any card-count change. See the [route explanation]({{ '/routes/blue-mountain-rivendell/' | relative_url }}) and [practice lab]({{ '/scenarios/blue-mountain-return-lab/' | relative_url }}).
 
