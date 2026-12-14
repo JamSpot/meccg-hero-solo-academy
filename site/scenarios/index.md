@@ -60,6 +60,8 @@ Use the new [Hazard Deck Balance Lab]({{ '/scenarios/hazard-deck-balance-lab/' |
 
 Use the [Hazard Combination Practice Lab]({{ '/scenarios/hazard-combo-lab/' | relative_url }}) when you are ready to test how the actual Dwarven Quest Hazard cards interact. It focuses on legality, timing, keying, support cards, and repeatable evidence rather than assumed combos.
 
+Use the new [River — Current Text & Site-Phase Timing Lab]({{ '/scenarios/river-timing-lab/' | relative_url }}) to apply the current River erratum. It teaches why River targets a site rather than a route region, how it can affect any company that moved to that site this turn, and when a Ranger can cancel its effect at the beginning of the Site Phase.
+
 Use the new [Iron Hill — River & Seized by Terror Route Lab]({{ '/scenarios/iron-hill-river-lab/' | relative_url }}) and its [model answer]({{ '/scenarios/iron-hill-river-lab/answer-key/' | relative_url }}) to compare direct Starter Movement with a staged four-region Region Movement through Grey Mountain Narrows. It tests the exact Seized by Terror split odds, the one-Ranger-per-River ruling, the Site Phase denial decision, and why the direct route remains the better default for the Iron Hill faction objective.
 
 ## Curriculum
