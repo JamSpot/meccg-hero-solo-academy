@@ -85,12 +85,18 @@ At the Haven, record the exact healing and untap result. A wounded character hea
 
 **Leg B2 — Rivendell to Blue Mountain Dwarf-hold**
 
-- Use the legal Starter Movement printed on the relevant Hero site card if its conditions are met; otherwise document the legal Region Movement route chosen.
+- Use **Region Movement** for this controlled comparison; do not assume Starter Movement can make this direct Haven-to-site journey.
+- Declare and verify the route **Rhudaur → Arthedain → Númeriador** against the physical Region cards. It is three regions including the endpoints, with no repeated region. Confirm each adjacency before the trial; if the physical map/card set does not support an adjacency, stop and document the discrepancy rather than silently substituting a route.
 - Blue Mountain Hero site card: 1/1.
 - Solo Hazard draw: **4**.
 - Five-character base Hazard Limit: **5**.
+- This Region Movement path names all three regions. That matters: unlike Starter Movement, Region Movement exposes the names of intervening regions for creature keying. Keep the movement type fixed in every repeat of Trial B.
 
 Total route Hazard draw after leaving Moria: **12**.
+
+
+
+**Movement-type control:** this experiment compares the waypoint and recovery choices, not Starter Movement against Region Movement. The Moria → Goblin-gate and Goblin-gate → Blue Mountain legs in Trial A are Region Movement; both legs in Trial B are also Region Movement. That keeps the site-path method consistent. Region Movement declares every region name in the path; Starter Movement uses the printed site path and identifies only the origin and destination region names (except Haven-to-Haven movement). A different movement type can change creature legality even when the destination and normal Hazard draw are unchanged. See [Council of Elrond rules, Movement/Hazard Phase Step 2](https://councilofelrond.org/rules/).
 
 ## What to record for every Movement/Hazard Phase
 
